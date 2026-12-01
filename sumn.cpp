@@ -1,3 +1,4 @@
+// C++ program to find sum of first n natural numbers. 
 #include<iostream>
 using namespace std;
 int main(){
