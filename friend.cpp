@@ -1,3 +1,4 @@
+// C++ program to demonstrate the use of friend function
 #include<iostream>
 #include<string>
 using namespace std;
