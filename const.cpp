@@ -1,3 +1,4 @@
+// C++ program to demonstrate the use of  default constructor
 #include<iostream>
 #include<string>
 using namespace std;
@@ -16,6 +17,7 @@ class student{
         cout<<"name:"<<name<<endl;
     }
 };
+
 int main(){
     student s;
     s.display();
