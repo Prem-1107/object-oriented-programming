@@ -1,3 +1,4 @@
+// code to demonstrate inline function
 #include<iostream>
 using namespace std;
 
