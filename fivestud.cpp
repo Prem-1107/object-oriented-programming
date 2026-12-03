@@ -1,3 +1,5 @@
+//Write a C++ program to create a class student with data members roll_no and name.
+// Create an array of 5 objects of the class and accept and display the details of all students.
 #include<iostream>
 #include<string>
 using namespace std;
