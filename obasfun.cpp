@@ -1,3 +1,4 @@
+//c++ program to demonstrate object as argument to function
 #include<iostream>
 #include<string>
 using namespace std;
