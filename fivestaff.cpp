@@ -1,3 +1,4 @@
+//c++ program for staff details and display the name of manager
 #include<iostream>
 #include<string>
 using namespace std;
