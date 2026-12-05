@@ -1,3 +1,4 @@
+// c++ code to demonstrate destructor.
 #include<iostream>
  #include<string>
  using namespace std;
