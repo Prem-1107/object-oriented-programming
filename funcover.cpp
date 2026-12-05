@@ -6,7 +6,7 @@ class math{
     public:
 
 int area(int side){
-    cout<<"aarea of square:";
+    cout<<"area of square:";
     return side*side;
 
 }
