@@ -18,8 +18,6 @@ class maths {
 };
 int main(){
     maths m;
-    
-    
     m.add(5);
     ++m;
     m.display();

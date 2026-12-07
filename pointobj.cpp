@@ -1,4 +1,4 @@
-//c++ program to demonstrate pointr to object.
+//c++ program to demonstrate pointer to object.
 #include<iostream>
 using namespace std;
 
