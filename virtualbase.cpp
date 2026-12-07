@@ -1,3 +1,4 @@
+//c++ program to demonstrate virtual base class.
 #include<iostream>
 using namespace std;
 class a{
