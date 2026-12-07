@@ -1,3 +1,4 @@
+//c++ program to demonstrate pointr to object.
 #include<iostream>
 using namespace std;
 
