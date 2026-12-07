@@ -1,3 +1,4 @@
+//c++ program to demonstrate virtual function.
 #include<iostream>
 using namespace std;
 
