@@ -1,3 +1,4 @@
+// c++ program to demonstrate this pointer.
 #include<iostream>
 #include<string>
 using namespace std;
