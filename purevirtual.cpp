@@ -1,4 +1,4 @@
-//c++ program to demonstrate pure virtual funtion.
+//c++ program to demonstrate pure virtual funtion....
 #include<iostream>
 using namespace std;
 
